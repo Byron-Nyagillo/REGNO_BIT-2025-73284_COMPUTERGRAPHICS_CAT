@@ -1,0 +1,2 @@
+# REGNO_BIT-2025-73284_COMPUTERGRAPHICS_CAT
+BIT 4102 Computer Graphics CAT- 14 Storey building plan
